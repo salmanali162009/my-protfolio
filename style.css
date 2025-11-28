@@ -1,0 +1,258 @@
+/* ===================== */
+/* GLOBAL STYLING */
+/* ===================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #0d0d0d;
+    color: #fff;
+    overflow-x: hidden;
+}
+
+/* ===================== */
+/* BACKGROUND ANIMATION */
+/* ===================== */
+.bg-animation span {
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    background: #00eaff;
+    border-radius: 50%;
+    animation: float 8s linear infinite;
+    opacity: 0.4;
+}
+
+.bg-animation span:nth-child(1){ left: 10%; animation-duration: 9s; }
+.bg-animation span:nth-child(2){ left: 30%; animation-duration: 6s; }
+.bg-animation span:nth-child(3){ left: 60%; animation-duration: 7s; }
+.bg-animation span:nth-child(4){ left: 80%; animation-duration: 10s; }
+.bg-animation span:nth-child(5){ left: 95%; animation-duration: 5s; }
+
+@keyframes float {
+    0% { transform: translateY(100vh); }
+    100% { transform: translateY(-10vh); }
+}
+
+/* ===================== */
+/* HEADER */
+/* ===================== */
+header {
+    width: 100%;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    background: rgba(0,0,0,0.8);
+    backdrop-filter: blur(4px);
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+nav a {
+    margin-left: 25px;
+    text-decoration: none;
+    color: #fff;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #00eaff;
+}
+
+/* MOBILE MENU BUTTON */
+.menu-btn {
+    display: none;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+/* ===================== */
+/* SECTIONS */
+/* ===================== */
+section {
+    text-align: center;
+    padding: 100px 10%;
+}
+
+/* HOME */
+.home {
+    height: 100vh;
+    padding-top: 150px;
+}
+
+.home h1 span {
+    color: #00eaff;
+}
+
+.highlight {
+    color: #00eaff;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 25px;
+    background: #00eaff;
+    color: #111;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* ABOUT */
+.about {
+    padding-top: 150px;
+}
+
+/* ===================== */
+/* SKILLS */
+/* ===================== */
+.skills-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.skill-card {
+    background: #1a1a1a;
+    padding: 25px;
+    width: 150px;
+    border-radius: 10px;
+    transition: 0.3s;
+    text-align: center;
+}
+
+.skill-card i {
+    font-size: 35px;
+    margin-bottom: 10px;
+    color: #00eaff;
+}
+
+.skill-card:hover {
+    transform: translateY(-10px);
+    background: #00eaff;
+    color: #000;
+}
+
+/* ===================== */
+/* PROJECTS */
+/* ===================== */
+.project-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.project-card {
+    background: #1a1a1a;
+    padding: 30px;
+    width: 280px;
+    border-radius: 10px;
+    transition: 0.3s;
+    text-align: center;
+    text-decoration: none;
+    color: white;
+}
+
+.project-card i {
+    font-size: 40px;
+    margin-bottom: 15px;
+    color: #00eaff;
+}
+
+.project-card:hover {
+    transform: translateY(-10px);
+    background: #00b7ff93;
+    color: #000;
+}
+
+
+/* ===================== */
+/* CONTACT */
+/* ===================== */
+.contact p {
+    margin: 10px 0;
+}
+
+/* ===================== */
+/* FOOTER */
+/* ===================== */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #111;
+}
+
+/* ===================== */
+/* SCROLL ANIMATIONS */
+/* ===================== */
+.scroll {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: 0.8s ease;
+}
+
+.scroll.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.scroll.left { transform: translateX(-50px); }
+.scroll.right { transform: translateX(50px); }
+.scroll.zoom { transform: scale(0.8); }
+
+.scroll.active.left,
+.scroll.active.right,
+.scroll.active.zoom {
+    transform: none;
+}
+
+/* ===================== */
+/* RESPONSIVE DESIGN */
+/* ===================== */
+
+@media (max-width: 768px) {
+
+    /* Mobile Menu */
+    nav {
+        display: none;
+        position: absolute;
+        top: 75px;
+        left: 0;
+        width: 100%;
+        background: #000;
+        flex-direction: column;
+        padding: 20px 0;
+    }
+
+    nav a {
+        margin: 15px 0;
+        display: block;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    /* Sections */
+    section {
+        padding: 80px 5%;
+    }
+
+    .home {
+        padding-top: 180px;
+    }
+}

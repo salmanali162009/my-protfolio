@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Portfolio</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Background Animation -->
+<div class="bg-animation">
+    <span></span><span></span><span></span><span></span><span></span>
+</div>
+
+<!-- Header -->
+<header>
+    <div class="logo"><i class="fas fa-code"></i> Portfolio</div>
+
+    <nav id="nav">
+        <a href="#home"><i class="fas fa-home"></i> Home</a>
+        <a href="#about"><i class="fas fa-user"></i> About</a>
+        <a href="#skills"><i class="fas fa-laptop-code"></i> Skills</a>
+        <a href="#projects"><i class="fas fa-folder-open"></i> Projects</a>
+        <a href="#contact"><i class="fas fa-envelope"></i> Contact</a>
+        <a href="cv.html" target="_blank"><i class="fas fa-file-lines"></i> CV</a>
+    </nav>
+
+    <div class="menu-btn" onclick="toggleMenu()">
+        <i class="fas fa-bars"></i>
+    </div>
+</header>
+
+<!-- Home Section -->
+<section id="home" class="home scroll fade">
+    <div class="content">
+        <h1>Hello, I'm <span>SALMAN ALI</span></h1>
+        <p>I’m a <span class="highlight">Web Developer</span> who builds responsive, animated websites.</p>
+        <a href="#projects" class="btn"><i class="fas fa-rocket"></i> View Projects</a>
+    </div>
+</section>
+
+<!-- About Section -->
+<section id="about" class="about scroll left">
+    <h2><i class="fas fa-user-circle"></i> About Me</h2>
+    <p>I create modern, responsive web interfaces using HTML, CSS and JavaScript.</p>
+</section>
+
+<!-- Skills Section -->
+<section id="skills" class="skills scroll right">
+    <h2><i class="fas fa-code"></i> My Skills</h2>
+    <div class="skills-container">
+
+        <div class="skill-card">
+            <i class="fab fa-html5"></i>
+            HTML
+        </div>
+
+        <div class="skill-card">
+            <i class="fab fa-css3-alt"></i>
+            CSS
+        </div>
+
+        <div class="skill-card">
+            <i class="fab fa-js"></i>
+            JavaScript
+        </div>
+
+      
+
+    </div>
+</section>
+
+<!-- Projects Section -->
+<section id="projects" class="projects scroll zoom">
+    <h2><i class="fas fa-folder-open"></i> My Projects</h2>
+
+    <div class="project-container">
+        
+        <div class="project-card">
+            <a href="https://salmanali162009.github.io/pp/"><i class="fas fa-globe"></i></a>
+            <h3>Portfolio Website</h3>
+            <p>A modern and animated personal portfolio website.</p>
+        </div>
+         
+        <div class="project-card">
+           <a href="https://salmanali162009.github.io/responsiv-daraz/" target="_blank"> <i class="fas fa-shopping-cart"></i></a>
+            
+            <h3>Daraz project</h3>
+            <p>A clean and responsive product store interface.</p>
+        </div>
+
+        <div class="project-card">
+            <a href="https://salmanali162009.github.io/OLX-/" target="_blank"><i class="fas fa-blog"></i></a>
+            <h3>My olx website</h3>
+            <p>A simple and responsive product store interface.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="contact scroll fade">
+    <h2><i class="fas fa-envelope"></i> Contact Me</h2>
+
+    <p><i class="fas fa-envelope"></i> salmanali162009@gmail.com</p>
+    <p><i class="fas fa-phone"></i> +123 456 789</p>
+</section>
+
+
+<footer>
+    © 2025 Protfolio — All Rights Reserved.
+</footer>
+
+<!-- Scroll + Mobile JS -->
+<script src="script.js"></script>
+</body>
+</html>
